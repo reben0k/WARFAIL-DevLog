@@ -1,31 +1,23 @@
 # WARFAIL — Version History
 
-A chronological overview of the game's development, from the first simulation to the current build.
+## v0.1 — The First Battle Simulation
 
-## v0.1 — First Battle Simulation
+We started with a battle simulation in C#. Both sides planned their moves, then their units carried out the orders at the same time. We could test a full turn before we had any graphics.
 
-- Created the first combat simulation in C#.
-- Implemented simultaneous turn execution.
-- Tested battle logic without graphics.
+## v0.2 — The First Arena in Unity
 
-## v0.2 — First Visual Prototype
+We built the first arena in Unity 6 and added basic unit models and lighting. From the battle camera, the blue units were hard to spot against the blue floor and walls.
 
-- Set up the project in Unity 6.
-- Created the first arena and basic unit models.
-- Introduced lighting, shaders and visual effects.
+![First arena](../screenshots/01-blue.webp)
 
-[View screenshot](../screenshots/01-blue.webp)
+## v0.3 — Making the Units Easier to See
 
-## v0.3 — Visual Improvements
+We changed the floor and walls to dark graphite. With less blue in the background, it was easier to see where each unit was before planning the next move.
 
-- Changed the arena floor and walls to dark graphite.
-- Improved contrast between units and the environment.
-- Refined lighting and arena details.
+![Updated arena](../screenshots/01-graphite.webp)
 
-[View screenshot](../screenshots/01-graphite.webp)
-
-[Related development entry — The First Arena](../entries/01-the-first-arena.md)
+[Read the full story — The First Arena](../entries/01-the-first-arena.md)
 
 ---
 
-[← Back to Development Log](../README.md)
+[← Back to the Development Log](../README.md)
