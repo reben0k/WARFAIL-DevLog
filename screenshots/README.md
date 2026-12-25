@@ -2,24 +2,22 @@
 
 ## Desolator
 
-I kept the same hull and compared three turrets. The bottom row shows how small changes in detail affect the triangle count.
+I kept the hull and tried different shapes for the turret.
 
-![Three turrets on one hull, with close-ups of the Blender model](desolator-comparison.png)
-
-[Original model](desolator-original.png) · [Concept](desolator-concept.png) · [Weapon reference](desolator-weapon.png) · [See the modeling process](../in-progress/desolator.md)
+[Original model](desolator-original.png) · [Concept](desolator-concept.png) · [Weapon reference](desolator-weapon.png) · [Animation test](../videos/README.md)
 
 ## Cerberus
 
-I used two sketches of the side guns so I could check where the mechanism would fit.
+Two early sketches of the side panels.
 
-| Stowed | Deployed |
-|---|---|
-| ![Closed side armor](cerberus-stowed.png) | ![Gun lifted into firing position](cerberus-deployed.png) |
+[Closed](cerberus-stowed.png) · [Open](cerberus-deployed.png) · [Original model](cerberus-original.png) · [Mount](cerberus-mount.png)
 
-[Original model](cerberus-original.png) · [Gun mount](cerberus-mount.png) · [Watch the test](../in-progress/README.md)
+## Eden
+
+[Two shots of the boat by the pier](../entries/02-the-boat-on-eden.md)
 
 ## Early Unity tests
 
-[First units](units-a.webp) · [More unit shapes](units-b.webp) · [Blue arena](01-blue.webp) · [Graphite arena](01-graphite.webp)
+[See the blue and graphite versions of the first arena](../versions/README.md)
 
-[Back to the diary](../README.md)
+[← Back to the diary](../README.md)
