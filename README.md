@@ -1,25 +1,29 @@
-# Models and sketches
+# WARFAIL — Development Log
 
-## Desolator
+I'm Nikita. I'm building a turn-based strategy game for Android in Unity.
 
-I kept the same hull and compared three turrets. The bottom row shows how small changes in detail affect the triangle count.
+Both players plan their moves at the same time. For the next five seconds, both sides carry out their orders and neither player can change them.
 
-![Three turrets on one hull, with close-ups of the Blender model](desolator-comparison.png)
+## How it started
 
-[Original model](desolator-original.png) · [Concept](desolator-concept.png) · [Weapon reference](desolator-weapon.png) · [See the modeling process](../in-progress/desolator.md)
+In 2018, my brother and I spent a lot of time playing a mobile game called Warfair. I loved the way battles worked, and I was genuinely sad when it shut down. I've wanted to make a game with that kind of combat ever since.
 
-## Cerberus
+These days I work as a driver and build WARFAIL in my spare time. I'm learning programming and 3D modeling with help from AI. This is where I write about what worked and what went wrong.
 
-I used two sketches of the side guns so I could check where the mechanism would fit.
+## Development history
 
-| Stowed | Deployed |
-|---|---|
-| ![Closed side armor](cerberus-stowed.png) | ![Gun lifted into firing position](cerberus-deployed.png) |
+[Start with the first arena](entries/01-the-first-arena.md) · [Diary entries](entries/) · [Development milestones](versions/)
 
-[Original model](cerberus-original.png) · [Gun mount](cerberus-mount.png) · [Watch the test](../in-progress/README.md)
+## What I'm working on
 
-## Early Unity tests
+The Desolator has one gun, but it fires two beams. I tried three different turrets on the same hull to see how that would look.
 
-[First units](units-a.webp) · [More unit shapes](units-b.webp) · [Blue arena](01-blue.webp) · [Graphite arena](01-graphite.webp)
+![Desolator model comparison](screenshots/desolator-comparison.png)
 
-[Back to the diary](../README.md)
+[See the model comparisons and effects](in-progress/)
+
+## More from the project
+
+- [Lessons](lessons/) — what changed in the way I work with AI, models and code.
+- [Screenshots](screenshots/) — early Unity scenes, sketches and 3D models.
+- [Videos](videos/) — firing tests, explosions and a Low vs. Ultra comparison.
