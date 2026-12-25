@@ -1,27 +1,25 @@
-# WARFAIL — Development Log
+# Models and sketches
 
-## How it started
+## Desolator
 
-Back in 2018, my brother and I used to spend a lot of time playing a mobile strategy game called Warfair.
+I kept the same hull and compared three turrets. The bottom row shows how small changes in detail affect the triangle count.
 
-I really liked the idea behind it and the way its mechanics worked. Unfortunately, the game was shut down soon after. I was genuinely disappointed, and ever since then I've wanted to create something similar.
+![Three turrets on one hull, with close-ups of the Blender model](desolator-comparison.png)
 
-I've always been comfortable around computers. These days I work as a driver and spend much of my free time developing my own game, WARFAIL.
+[Original model](desolator-original.png) · [Concept](desolator-concept.png) · [Weapon reference](desolator-weapon.png) · [See the modeling process](../in-progress/desolator.md)
 
-With the help of AI, I'm learning game development, programming, 3D modeling and many other things along the way. Eventually, I'd like to explore the possibility of working in this field professionally.
+## Cerberus
 
-I started sharing my progress on GitHub and LinkedIn to document what I've managed to achieve, the mistakes I've made, the problems I've solved and everything I'm still learning.
+I used two sketches of the side guns so I could check where the mechanism would fit.
 
-## About WARFAIL
-
-WARFAIL is a turn-based strategy game for Android, developed in Unity.
-
-Both players plan their moves simultaneously and then watch their orders play out in real time.
-
-The game is currently in development.
-
-## Development history
-
-| Entry | Topic |
+| Stowed | Deployed |
 |---|---|
-| [01 — The First Arena](entries/01-the-first-arena.md) | Visual clarity and color contrast |
+| ![Closed side armor](cerberus-stowed.png) | ![Gun lifted into firing position](cerberus-deployed.png) |
+
+[Original model](cerberus-original.png) · [Gun mount](cerberus-mount.png) · [Watch the test](../in-progress/README.md)
+
+## Early Unity tests
+
+[First units](units-a.webp) · [More unit shapes](units-b.webp) · [Blue arena](01-blue.webp) · [Graphite arena](01-graphite.webp)
+
+[Back to the diary](../README.md)
