@@ -1,17 +1,9 @@
 # 01 — The First Arena
 
-The first version of WARFAIL could simulate a battle without any graphics. Once we had the basic combat working, we built the first arena in Unity.
+Our first arena was blue. So were the lights, the walls and most of the floor.
 
-![First version of the arena](../screenshots/01-blue.webp)
+It looked fine up close. When we pulled the camera back, the bright details got lost. We kept the blue lights and changed the floor and walls to graphite.
 
-We used similar shades of blue for the floor, the walls and the units on one side. From the angle you see during a match, it was hard to pick out your units against the background.
+[Compare the two versions](../versions/README.md) · [Next — The boat on Eden](02-the-boat-on-eden.md)
 
-We changed the floor and walls to dark graphite and kept the bright blue around the units and their base.
-
-![Updated version of the arena](../screenshots/01-graphite.webp)
-
-That made it much easier to see where each unit was before planning the next move.
-
----
-
-[← Back to development history](../README.md)
+[← Back to the diary](../README.md)
