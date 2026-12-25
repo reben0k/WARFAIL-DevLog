@@ -1,23 +1,35 @@
 # WARFAIL — Version History
 
-## v0.1 — The First Battle Simulation
+**v0.1** — The first prototype had no graphics yet.
 
-We started with a battle simulation in C#. Both sides planned their moves, then their units carried out the orders at the same time. We could test a full turn before we had any graphics.
+## v0.2 — The first arena
 
-## v0.2 — The First Arena in Unity
+We used blue for both the floor and the lights. It was hard to tell where one ended and the other began.
 
-We built the first arena in Unity 6 and added basic unit models and lighting. From the battle camera, the blue units were hard to spot against the blue floor and walls.
+![Blue light against the original blue floor](../screenshots/arena-blue.png)
 
-![First arena](../screenshots/01-blue.webp)
+## v0.3 — A darker floor
 
-## v0.3 — Making the Units Easier to See
+We switched the floor and walls to graphite. The same blue stood out much more clearly.
 
-We changed the floor and walls to dark graphite. With less blue in the background, it was easier to see where each unit was before planning the next move.
+![Blue light against the darker floor](../screenshots/arena-graphite.png)
 
-![Updated arena](../screenshots/01-graphite.webp)
+## Eden — How the scenery changed
 
-[Read the full story — The First Arena](../entries/01-the-first-arena.md)
+These are two versions of the same landscape.
 
----
+### Eden V2
 
-[← Back to the Development Log](../README.md)
+Trees and cliffs filled the space around the waterfall.
+
+![Trees and cliffs around the waterfall on Eden](../screenshots/eden-v2.png)
+
+### Eden V4
+
+We moved the cliffs back. You could see more of the riverbank, but I missed the trees.
+
+![The same waterfall with more open space around it](../screenshots/eden-v4.png)
+
+[The first arena](../entries/01-the-first-arena.md) · [A closer look at Eden](../entries/02-the-boat-on-eden.md) · [What I'm working on now](../in-progress/README.md)
+
+[← Back to the development log](../README.md)
