@@ -1,66 +1,37 @@
 # Work in Progress
 
-This is where I share what I'm currently working on. Some of these ideas will make it into the game, others will probably change along the way.
-
 [← Back to the development log](../README.md)
+
+## What I'm working on now
+
+I plan to keep updating the arenas, including Eden. I'm also working on balance, sound and the game menus.
+
+I'll update the [visual history](../versions/README.md) as the arenas change.
 
 ## Desolator — Finding the right weapon
 
-Generating a 3D model turned out to be only the beginning.
+I liked the hull, so I kept it and tried three different turrets.
 
-I was happy with the hull, but the weapon didn't quite match the way the unit was supposed to attack. Instead of generating the entire model again, I started working on the weapon separately.
+![Original Desolator model](../screenshots/desolator-original.png)
 
-![Desolator original model](../screenshots/desolator-original.png)
+[How the design changed](desolator.md/README.md) · [Watch the animation test](../videos/README.md)
 
-I kept the same hull and compared three different turret designs.
+## Cerberus — Early sketches
 
-![Desolator turret comparison](../screenshots/desolator-comparison.png)
+I used two sketches to show the shape I wanted.
 
-I'm also learning how much detail I can remove without making the model look noticeably worse on a phone.
-
-[Early concept](../screenshots/desolator-concept.png) · [Weapon reference](../screenshots/desolator-weapon.png)
-
----
-
-## Cerberus — Retractable weapons
-
-I wanted the guns to come out of the sides of the body instead of sitting on top of it.
-
-The difficult part was explaining exactly how the mechanism should move and where the weapons should fit when folded.
-
-### Retracted
-
-![Cerberus with retracted weapons](../screenshots/cerberus-stowed.png)
-
-### Deployed
-
-![Cerberus with deployed weapons](../screenshots/cerberus-deployed.png)
-
-Using separate references for both positions made it easier to explain what I wanted and check whether the mechanism made sense.
-
-[Original model](../screenshots/cerberus-original.png) · [Weapon mount](../screenshots/cerberus-mount.png)
-
----
+| Closed | Open |
+| --- | --- |
+| ![Closed side panels](../screenshots/cerberus-stowed.png) | ![Open side panels](../screenshots/cerberus-deployed.png) |
 
 ## Weapons and visual effects
 
-I want each weapon to have its own visual identity.
+I wanted each effect to be easy to recognize. These are some of my earlier animation tests.
 
-A missile, a laser and a physical collision should be easy to tell apart, even when several units are attacking at the same time.
-
-These are some of my recent Blender tests.
-
-![Weapon and impact tests](../videos/warfail-impact.gif)
-
-I'm still working on how these effects will look and perform on mobile devices.
-
----
+![Animation tests](../videos/warfail-impact.gif)
 
 ## What I'm learning
 
-- How to give AI more precise instructions using visual references.
-- How to work on individual parts without rebuilding an entire model.
-- How to balance visual detail and mobile performance.
-- How to document mistakes so I don't keep repeating them.
+I get better results when I point out which parts of a model I want to keep.
 
-[Development history](../versions/) · [Screenshots](../screenshots/) · [Back to the development log](../README.md)
+[Lessons](../lessons/README.md) · [Screenshots](../screenshots/README.md) · [Back to the diary](../README.md)
