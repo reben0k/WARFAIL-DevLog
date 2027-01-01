@@ -18,7 +18,7 @@ These days I work as a driver and build WARFAIL in my spare time. I'm learning p
 
 ## Development history
 
-[01 — The first arena](entries/01-the-first-arena.md) · [02 — The boat on Eden](entries/02-the-boat-on-eden.md)
+[01 — The first arena](entries/01-the-first-arena.md) · [02 — The boat on Eden](entries/02-the-boat-on-eden.md) · [03 — Five worlds](entries/03-five-worlds.md)
 
 [Diary entries](entries/) · [Development milestones](versions/)
 
